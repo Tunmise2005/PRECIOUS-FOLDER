@@ -1,0 +1,27 @@
+/* Comments Section Styles */
+.comments-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#comment-input {
+    width: 70%;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+#post-comment {
+    padding: 10px 20px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#post-comment:hover {
+    background-color: #d42e37;
+}

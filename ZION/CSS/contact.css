@@ -1,0 +1,32 @@
+/* Contact Section Styles */
+#contact {
+    background-color: #222;
+    padding: 60px;
+    text-align: center;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#contact input, #contact textarea {
+    padding: 10px;
+    width: 60%;
+    font-size: 1rem;
+}
+
+#contact button {
+    padding: 10px 20px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+#contact button:hover {
+    background-color: #d42e37;
+}

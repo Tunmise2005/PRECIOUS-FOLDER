@@ -1,0 +1,19 @@
+/* Merch Store Section Styles */
+#store {
+    padding: 60px;
+    text-align: center;
+    background-color: #1d1d1d;
+}
+
+#store button {
+    padding: 10px 20px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+#store button:hover {
+    background-color: #d42e37;
+}

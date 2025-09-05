@@ -1,0 +1,17 @@
+/* About Us Section Styles */
+#about {
+    background-color: #1d1d1d;
+    padding: 60px;
+    text-align: center;
+    color: white;
+}
+
+#about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}

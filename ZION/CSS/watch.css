@@ -1,0 +1,16 @@
+/* Watch Now Section Styles */
+#watch {
+    background-color: #111;
+    padding: 60px;
+    text-align: center;
+}
+
+#watch h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#watch video {
+    max-width: 100%;
+    border-radius: 10px;
+}
